@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>С Восьмым Марат!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌺 Поздравляю с вашим днём! 🌺</h1>
+        <p>Спасибо за любовь, заботу и нежность</p>
+    </header>
+
+    <section class="gallery">
+        <img src="Flowers.png" alt="Цветы">
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <h3>Мама</h3>
+            <p>Ты всегда рядом 💑</p>
+        </div>
+        <div class="card">
+            <h3>Бабушка</h3>
+            <p>Я тебя очень люблю 💕</p>
+        </div>
+        <div class="card">
+            <h3>Тёть Валя</h3>
+            <p>Ты солнышко💓</p>
+        </div>
+        <div class="card">
+            <h3>Ещё Бабушка</h3>
+            <p>Очень люблю💖</p>
+        </div>
+    </section>
+
+    <button class="surprise-btn" id="surpriseBtn">Открыть сюрприз</button>
+
+    <div class="surprise" id="surpriseBlock">
+        💐 Вы самые-самые! 💐
+    </div>
+
+    <script>
+        // Ждём пока загрузится вся страница
+        document.addEventListener('DOMContentLoaded', function() {
+            const btn = document.getElementById('surpriseBtn');
+            const surprise = document.getElementById('surpriseBlock');
+            
+            // Проверяем что кнопка и сюрприз найдены
+            console.log('Кнопка:', btn);
+            console.log('Сюрприз:', surprise);
+            
+            btn.addEventListener('click', function() {
+                console.log('Кнопку нажали!');
+                
+                if (surprise.classList.contains('show')) {
+                    surprise.classList.remove('show');
+                    btn.textContent = 'Открыть сюрприз';
+                } else {
+                    surprise.classList.add('show');
+                    btn.textContent = 'Закрыть сюрприз';
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
